@@ -1,4 +1,84 @@
 /* Add screen styles below */
-a.active {
-    font-weight: bold;
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #FCFFF8;
+}
+
+
+.topbar {
+  background-color: #1D1D1D;
+  padding: 30px 50px;
+  text-align: left; 
+}
+
+.topbar h1 {
+  margin: 0;
+  color: #FCFFF8;
+  font-size: 44px;
+}
+
+
+.hero {
+  background-color: #5A7864;
+  padding: 70px 60px 90px;
+}
+
+
+.hero h2 {
+  text-align: center; 
+  color: #FCFFF8;
+  font-size: 48px;
+  max-width: 900px;
+  margin: 0 auto 60px;
+  line-height: 1.2;
+}
+
+
+.bio-section {
+  display: flex;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  align-items: flex-start;
+}
+
+
+.bio-section img {
+  width: 260px;
+  height: 400px;
+  border-radius: 6px;
+}
+
+
+.bio-text {
+  max-width: 650px;
+}
+
+.bio-text h3,
+.bio-text p {
+  color: #FCFFF8;
+}
+
+.bio-text h3 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.bio-text p {
+  font-size: 22px;
+  line-height: 1.6;
+}
+
+
+@media (max-width: 900px) {
+  .bio-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero h2 {
+    font-size: 34px;
+  }
 }
